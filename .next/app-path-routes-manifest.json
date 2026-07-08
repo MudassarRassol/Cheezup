@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/admin/page": "/admin",
+  "/api/health/route": "/api/health",
+  "/cart/page": "/cart",
+  "/checkout/page": "/checkout",
+  "/contact/page": "/contact",
+  "/deals/page": "/deals",
+  "/favorites/page": "/favorites",
+  "/gallery/page": "/gallery",
+  "/menu/page": "/menu",
+  "/order/page": "/order",
+  "/page": "/",
+  "/tracking/page": "/tracking"
+}
